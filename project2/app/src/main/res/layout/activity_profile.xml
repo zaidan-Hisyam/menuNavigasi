@@ -11,13 +11,23 @@
         android:layout_height="?attr/actionBarSize"
         android:background="#F44336"
         app:title="Profile"
-        android:titleTextColor="@android:color/white" />
+        app:titleTextColor="@android:color/white" />
+
+    <ImageView
+        android:id="@+id/iv_profile"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="200dp"
+        android:src="@drawable/ic_profile_white" />
 
     <TextView
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
         android:gravity="center"
-        android:text="Selamat datang di Profile"
+        android:text="NO FACE NO NAME"
         android:textSize="24sp"
         android:textStyle="bold" />
+
 </LinearLayout>

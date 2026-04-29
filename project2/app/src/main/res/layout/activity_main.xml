@@ -19,7 +19,7 @@
             android:layout_height="?attr/actionBarSize"
             android:background="#922525"
             android:titleTextColor="@android:color/white"
-            app:title="Project 2" />
+            app:title="Menu dan Navigasi" />
 
         <TextView
             android:layout_width="match_parent"

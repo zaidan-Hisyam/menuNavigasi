@@ -61,18 +61,25 @@ public class MainActivity extends AppCompatActivity {
         return true;
     }
 
+    boolean isFavoriteAdded = false;
+
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
         int id = item.getItemId();
 
-        if (id == R.id.action_settings) {
-            Toast.makeText(this, "Settings diklik ", Toast.LENGTH_SHORT).show();
+        if (id == R.id.action_help) {
+            Toast.makeText(this, "Pria Tidak Bercerita", Toast.LENGTH_SHORT).show();
             return true;
         } else if (id == R.id.action_favorites) {
-            Toast.makeText(this, "Favorites diklik ", Toast.LENGTH_SHORT).show();
+            if (!isFavoriteAdded) {
+                Toast.makeText(this, "Berhasil ditambah ke favorit", Toast.LENGTH_SHORT).show();
+                isFavoriteAdded = true;
+            } else {
+                Toast.makeText(this, "Sudah ditambah ke favorit", Toast.LENGTH_SHORT).show();
+            }
             return true;
         } else if (id == R.id.action_contact) {
-            Toast.makeText(this, "Contact diklik ", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "silahkan hubungi nomor 081235381934 ", Toast.LENGTH_SHORT).show();
             return true;
         }
 
